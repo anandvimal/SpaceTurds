@@ -1,2 +1,2 @@
 # SpaceTurds
-pygame game smimilar to space invaders.
+just a funny script. you will laugh if you run this.
